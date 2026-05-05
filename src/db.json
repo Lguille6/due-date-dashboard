@@ -1,0 +1,18 @@
+{
+  "assignments": [
+    {
+      "id": 1,
+      "title": "Math Homework",
+      "description": "Complete exercises 1-10 on page 42.",
+      "dueDate": "2024-07-01",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Science Project",
+      "description": "Build a model of the solar system.",
+      "dueDate": "2024-07-15",
+      "completed": false
+    }
+  ]
+}
